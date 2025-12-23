@@ -1,0 +1,8 @@
+export { default as HomeSidebar } from './HomeSidebar.vue'
+export { default as HomeHeader } from './HomeHeader.vue'
+export { default as HeroBanner } from './HeroBanner.vue'
+export { default as QuickAccess } from './QuickAccess.vue'
+export { default as RecommendedSection } from './RecommendedSection.vue'
+export { default as KnowledgeBaseSection } from './KnowledgeBaseSection.vue'
+export { default as RecentEdits } from './RecentEdits.vue'
+export { default as OfficeAssistant } from './OfficeAssistant.vue'
